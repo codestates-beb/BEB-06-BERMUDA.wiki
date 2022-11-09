@@ -2,7 +2,7 @@ Welcome to the BEB-06-BERMUDA wiki!
 
 :technologist: 서민석 - BackEnd
 <br>
-: server <-> user <br>
+: server, DB <br>
 : Bet, Vote - Connection FE2BE
 <br><br>
 :technologist: 김태우 - FrontEnd
